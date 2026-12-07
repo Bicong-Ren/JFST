@@ -1,0 +1,5 @@
+numpy==1.26.3
+torch==2.0.0
+POT==0.9.6.post1
+scipy==1.13.1
+FrEIA==0.2
