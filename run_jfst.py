@@ -1,8 +1,6 @@
 """Single-run NumPy interface and invertible network construction."""
 
-# Invertible-network setup adapted from TDM: https://github.com/hezgit/TDM/blob/main/run_tdm.py
-# JFST adds a single-run NumPy API and explicit device selection.
-# Changes present in the October 2026 reviewer snapshot; notice added 2026-12-07.
+# Invertible network setup modified from TDM (October 2026).
 
 import numpy as np
 import torch

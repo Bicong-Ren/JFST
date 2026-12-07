@@ -1,8 +1,6 @@
 """JFST optimization with a fixed number of iterations."""
 
-# Adapted from TDM's imputation loop: https://github.com/hezgit/TDM/blob/main/tdm.py
-# JFST changes include feature–structure FGW coupling and final-iterate output.
-# Changes present in the October 2026 reviewer snapshot; notice added 2026-12-07.
+# Modified from TDM (October 2026).
 
 import numpy as np
 import ot
