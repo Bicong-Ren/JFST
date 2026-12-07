@@ -23,8 +23,6 @@ python demo.py
 We gratefully thank the authors for the following software and datasets:
 
 - [TDM](https://github.com/hezgit/TDM) (We adapted the implementation of distribution matching)
-- [MissingDataOT](https://github.com/BorisMuzellec/MissingDataOT) (Data preparation, mask generation, and evaluation utilities acknowledged by TDM)
 - [FrEIA](https://github.com/vislearn/FrEIA) (We used the implementations of invertible neural networks)
-- [POT](https://github.com/PythonOT/POT) (We used its optimal transport solvers)
 - [HyperImpute](https://github.com/vanderschaarlab/hyperimpute) (We used the implementations of several baselines)
 - [UCI Datasets](https://archive.ics.uci.edu/) (We used the datasets for evaluation)
